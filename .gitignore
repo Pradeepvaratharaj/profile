@@ -1,0 +1,16 @@
+dist/
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+node_modules/
+*.log
+
+# Earlier experiments and untrimmed source images are kept locally.
+assets/cloud-sky.jpg
+assets/crt-monitor.png
+assets/gmail.svg
+assets/fin-edge-logo.jpg
+assets/street-visuals-logo.png
+assets/vectorized-bliss.svg

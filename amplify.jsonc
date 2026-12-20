@@ -1,0 +1,8 @@
+{
+  "name": "pradeep-varatharaj-portfolio",
+  "deploy": {
+    "install": "true",
+    "build": "node build.mjs",
+    "output_directory": "dist"
+  }
+}

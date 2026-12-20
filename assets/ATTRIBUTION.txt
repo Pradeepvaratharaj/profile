@@ -1,0 +1,20 @@
+bliss-photo.jpg is a photographic Windows XP Bliss wallpaper downloaded from:
+https://hdqwalls.com/download/2880x1800/windows-xp-bliss-4k
+The original Bliss photograph is associated with Microsoft. The portfolio owner confirmed permission to publish it in this website.
+
+crt-monitor-clean.png was generated for this portfolio with OpenAI image generation.
+
+cloud-sky.jpg: "Bright blue sky with scenic white cloud patterns" by Trixia Lao.
+Source: https://commons.wikimedia.org/wiki/File:Bright_blue_sky_with_scenic_white_cloud_patterns.jpg
+License: CC0 1.0 Universal Public Domain Dedication.
+
+sky-clouds-v2.jpg: "Blue sky with white, fluffy clouds" by Luke Greenwood.
+Source: https://unsplash.com/photos/blue-sky-with-white-fluffy-clouds--tRBTJM6dFo
+License: Unsplash License. The same photo is used behind the landing and content pages.
+
+linkedin.svg: LinkedIn icon from Wikimedia Commons (author: LinkedIn).
+https://commons.wikimedia.org/wiki/File:LinkedIn_icon.svg
+gmail-color.svg: Gmail icon (2020) from Wikimedia Commons (author: Google).
+https://commons.wikimedia.org/wiki/File:Gmail_icon_(2020).svg
+github.svg: GitHub glyph from Simple Icons.
+https://github.com/simple-icons/simple-icons
