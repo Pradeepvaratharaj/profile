@@ -23,7 +23,7 @@ Use Node.js 22 or newer:
 node build.mjs
 ```
 
-The command validates local file references and copies the site files used at runtime into `dist/`. GitHub Pages deploys this output automatically on pushes to `main`. The repository also contains an optional AWS Amplify configuration in `amplify.jsonc`.
+The command validates local file references and copies the site files used at runtime into `dist/`. GitHub Pages currently publishes the `gh-pages` branch. Automatic builds from `main` require GitHub Actions, which is blocked by an account billing issue; until that is resolved, publish a new `dist/` build to `gh-pages` after changes. The repository also contains an optional AWS Amplify configuration in `amplify.jsonc`.
 
 ## Project links
 
