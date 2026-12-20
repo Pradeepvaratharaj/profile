@@ -2,6 +2,8 @@
 
 A responsive, three-page personal portfolio with a nostalgic CRT introduction. The introduction opens the About Me page automatically; Projects and Contact are available in the navigation.
 
+**Live site:** https://pradeepvaratharaj.github.io/profile/
+
 ## Features
 
 - About Me, Projects, and Contact pages with responsive layouts
@@ -21,7 +23,7 @@ Use Node.js 22 or newer:
 node build.mjs
 ```
 
-The command validates local file references and copies the site files used at runtime into `dist/`. AWS Amplify uses the same command from `amplify.jsonc`. The `main` branch is intended for automatic production deployment.
+The command validates local file references and copies the site files used at runtime into `dist/`. GitHub Pages deploys this output automatically on pushes to `main`. The repository also contains an optional AWS Amplify configuration in `amplify.jsonc`.
 
 ## Project links
 
